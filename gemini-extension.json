@@ -1,0 +1,11 @@
+{
+  "name": "callforme",
+  "version": "1.0.0",
+  "description": "CallForMe lets your AI agent phone US and Canadian businesses: it works the menu and hold, asks your agent when the business needs more, and returns a transcript. $1 per answered call.",
+  "mcpServers": {
+    "callforme": {
+      "httpUrl": "https://callforme.tel/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
