@@ -1,0 +1,23 @@
+{
+  "name": "callforme",
+  "version": "1.0.0",
+  "description": "CallForMe lets your AI agent phone US and Canadian businesses: it works the menu and hold, asks your agent when the business needs more, and returns a transcript. $1 per answered call.",
+  "author": {
+    "name": "Great Work LLC",
+    "email": "hello@greatwork.company",
+    "url": "https://callforme.tel"
+  },
+  "homepage": "https://callforme.tel",
+  "repository": "https://github.com/callforme-tel/callforme",
+  "license": "MIT",
+  "keywords": [
+    "phone calls",
+    "ai phone call",
+    "call businesses",
+    "mcp",
+    "mcp server",
+    "ai agent",
+    "voice agent",
+    "hold"
+  ]
+}
